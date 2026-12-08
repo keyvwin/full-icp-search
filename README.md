@@ -22,9 +22,13 @@ segment for free first, then pays per row found through your Apify account.
 Eight skills teach the agent the method: size first, cap the spend, keep lists clean,
 report what was skipped. See [skills/](skills/).
 
-Pricing is per row delivered, printed in each tool's description (people rows from
-$0.95 per 1,000, leads with emails from $1.50 per 1,000, decision makers $3.20 per
-1,000). Nothing is charged per search; counts and previews are free. On the Free Apify
+Pricing is per row delivered, printed in each tool's description (per 1,000 on the Free
+Apify plan: people rows $2, leads with an email $3, companies $2, decision makers $3.20
+plus $4.80 for each one delivered with an email). Paid plans pay less. `full-icp-search` bills per row type, per 1,000 (Free / Starter / Scale /
+Business and up): company $2 / $2 / $1.75 / $1.50, lead with an email $3 / $2.50 / $2 / $1.50,
+person without an email $1 / $1 / $0.90 / $0.80, job $1.60 / $1.60 / $1.40 / $1.20, mobile
+number $5 / $4 / $3.50 / $3 (off unless asked); social links on lead rows are free. It takes
+`departments` as well as the seniority levels it already had. Nothing is charged per search; counts and previews are free. On the Free Apify
 plan each Actor gives an account 500 rows a month and up to 100 rows per run; the
 people and leads searches return up to 25 rows per run when an agent starts them.
 Any paid Apify plan lifts these limits.

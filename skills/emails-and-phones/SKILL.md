@@ -12,7 +12,7 @@ for. A miss, an invalid entry and a person without that field are free rows.
 
 | The user has | Wants | Tool | Input |
 |---|---|---|---|
-| Profile URLs | email | `b2bsearch--linkedin-email-finder` | `profileUrls`; `includePersonalEmails: true` to allow personal mailboxes |
+| Profile URLs | email | `b2bsearch--linkedin-email-finder` | `profileUrls`; `includePersonalEmails: true` to allow personal mailboxes. Off unless asked: `includeProfilesWithoutEmail` ($3.50 per 1,000 profiles without an email), `includePhones` ($18 per 1,000), `includeSocialLinks` ($3 per 1,000) |
 | Profile URLs | mobile number | `b2bsearch--linkedin-to-phone` | `profileUrls` |
 | Profile URLs | full profile with contacts | `call-actor` → `b2bsearch/profile-lookup` | `profileUrls`, `contacts: true`, `compact: true` |
 | Name + company domain | work email | `b2bsearch--work-email-finder` | `lookups`; `verifyTopCandidate: true` to check the best candidate |
@@ -22,13 +22,18 @@ for. A miss, an invalid entry and a person without that field are free rows.
 
 Several fields for the same people (email and phone and the profile): one
 `profile-lookup` or `reverse-email-lookup` run with `contacts: true` instead of three
-narrow runs.
+narrow runs. `profile-lookup` and `reverse-email-lookup` add a direct phone for $10
+and social links for $3 per 1,000 people who have them, with `contacts: true`
+(`includePhones`, `includeSocialLinks`, on unless turned off; off, the row says
+`phoneOnRecord` or `socialLinksOnRecord`).
 
 ## Workflow
 
 1. Count the entries and say the ceiling before the run: entries × the price in the
-   tool description. Emails are $8 per 1,000 found, verified mobiles $12 per 1,000 on
-   the Free plan (cheaper on paid plans). Wait for a yes above a few dollars.
+   tool description. Emails from the profile-URL finder are $10 per 1,000 found ($9 on
+   Scale, $8 on Business and up). Direct phone numbers are $18 per 1,000 found ($16 on
+   Scale, $14 on Business and up). A miss is free. `work-email-finder` is $8 per 1,000 names that produce candidates ($7.20 on
+   Scale, $6.40 on Business and up). Wait for a yes above a few dollars.
 2. Run with `callOptions.maxTotalChargeUsd` on `call-actor` as a hard cap.
 3. Read the rows with `get-dataset-items`. Every row has `_status` and `_input`, so it
    joins back to the user's list.
