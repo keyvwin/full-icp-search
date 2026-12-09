@@ -155,3 +155,17 @@ Same data and the same Apify account, split by job:
 - [Account Signals](https://github.com/keyvwin/account-signals): new hires and job changes at target accounts, champion tracking, lookalike companies
 
 All of them install from one Claude Code marketplace: `claude plugin marketplace add keyvwin/b2bsearch-plugin`.
+
+<!-- actor-links:start -->
+## Apify Actors used here
+
+- [LinkedIn People Search Scraper](https://apify.com/b2bsearch/people-database-search)
+- [B2B Leads Finder & Scraper](https://apify.com/b2bsearch/b2b-leads-finder)
+- [LinkedIn Company Search Scraper](https://apify.com/b2bsearch/company-database-search)
+- [LinkedIn Decision Maker Email Finder by Domain](https://apify.com/b2bsearch/domain-to-decision-makers)
+- [Work Email Finder by Name & Domain](https://apify.com/b2bsearch/work-email-finder)
+- [LinkedIn Jobs Database API](https://apify.com/b2bsearch/linkedin-job-search-api)
+- [LinkedIn Email Finder](https://apify.com/b2bsearch/linkedin-email-finder)
+- [LinkedIn Phone Number Finder](https://apify.com/b2bsearch/linkedin-to-phone)
+- [Full ICP Search](https://apify.com/b2bsearch/full-icp-search)
+<!-- actor-links:end -->

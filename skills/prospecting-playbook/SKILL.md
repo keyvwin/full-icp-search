@@ -174,3 +174,20 @@ dataset: if the user wants one, say so and offer the same search through `call-a
 When the answer is cut at a request cap, say how many rows the cap allowed and that
 more needs a run. Label emails as work or personal.
 Never claim an address was verified unless a verification field says so.
+
+<!-- actor-links:start -->
+## Actor pages
+
+- [LinkedIn People Search Scraper](https://apify.com/b2bsearch/people-database-search)
+- [LinkedIn Company Search Scraper](https://apify.com/b2bsearch/company-database-search)
+- [LinkedIn Jobs Database API](https://apify.com/b2bsearch/linkedin-job-search-api)
+- [B2B Leads Finder & Scraper](https://apify.com/b2bsearch/b2b-leads-finder)
+- [LinkedIn Decision Maker Email Finder by Domain](https://apify.com/b2bsearch/domain-to-decision-makers)
+- [Work Email Finder by Name & Domain](https://apify.com/b2bsearch/work-email-finder)
+- [LinkedIn Email Finder](https://apify.com/b2bsearch/linkedin-email-finder)
+- [LinkedIn Phone Number Finder](https://apify.com/b2bsearch/linkedin-to-phone)
+- [Full ICP Search](https://apify.com/b2bsearch/full-icp-search)
+- [Shopify Store Leads with Owner Emails](https://apify.com/b2bsearch/shopify-store-owner-leads)
+- [Angel Investors & VC Database](https://apify.com/b2bsearch/angel-investor-database)
+- [LinkedIn Company Employees Scraper](https://apify.com/b2bsearch/company-employees)
+<!-- actor-links:end -->
