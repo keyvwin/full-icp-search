@@ -54,7 +54,7 @@ most the run can cost, waits for your yes and then runs with a spend cap.
 | `/champion-moves` | Find your champions who moved. |
 | `/qualify-signup` | Qualify inbound sign-ups by email, Gmail included. |
 
-The `ready-made-tasks` skill holds 32 tested inputs, each a public Apify task page:
+The `ready-made-tasks` skill holds 31 tested inputs, each a public Apify task page:
 
 
 Generated from [recipes/tasks.json](https://github.com/keyvwin/b2bsearch-plugin/blob/main/recipes/tasks.json).
